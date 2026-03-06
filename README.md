@@ -97,16 +97,15 @@ npm install
 
 > **Important:** Unlike many MCP servers, this server requires direct process piping and cannot be accessed via TCP ports or through npm directly due to how it handles FastMCP's I/O interactions. The local installation method is the most reliable approach.
 
-### Cursor CLI Alternative
+### Claude Code CLI Alternative
 
-If you prefer using Cursor's CLI:
+If you prefer using the Claude Code CLI:
 
 ```bash
-claude mcp add unsplash npx tsx /path/to/unsplash-smart-mcp-server/src/server.ts --cwd /path/to/unsplash-smart-mcp-server
-claude mcp config set unsplash UNSPLASH_ACCESS_KEY=your_api_key_here
+claude mcp add unsplash -e UNSPLASH_ACCESS_KEY=your_api_key_here -- npx tsx /path/to/unsplash-smart-mcp-server/src/server.ts
 ```
 
-Replace the paths and API key with your actual values.
+Replace the path and API key with your actual values.
 
 ### Via Docker (Most Reliable Method)
 
